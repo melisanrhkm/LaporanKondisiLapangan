@@ -1,27 +1,35 @@
-# Aplikasi Laporan Kondisi Lapangan
+# 📍 Laporan Kondisi Lapangan
 
-Aplikasi Laporan Kondisi Lapangan merupakan aplikasi berbasis mobile yang dikembangkan menggunakan React Native dan Expo. Aplikasi ini digunakan untuk mencatat, mengelola, dan memantau kondisi lapangan berdasarkan lokasi dan status kondisi yang dilaporkan.
+**Catat kondisi lapangan jadi lebih mudah dalam satu aplikasi!**
 
-## 🚀 Teknologi yang Digunakan
+Laporan Kondisi Lapangan adalah aplikasi mobile sederhana yang dibuat untuk membantu mencatat dan mengelola kondisi suatu lokasi secara praktis. Dengan aplikasi ini, pengguna bisa menambahkan laporan, melihat daftar laporan, mengedit informasi, hingga menghapus data yang sudah tidak diperlukan.
 
-- React Native
-- Expo
-- TypeScript
-- SQLite (`expo-sqlite`)
+Aplikasi ini juga bisa digunakan secara offline karena data disimpan langsung di perangkat menggunakan SQLite. Jadi, nggak perlu khawatir kalau sedang tidak ada koneksi internet! 
 
-## ✨ Fitur Aplikasi
+## ✨ Apa saja yang bisa dilakukan?
 
-- **Tambah Laporan:** Menambahkan laporan kondisi lapangan berdasarkan lokasi.
-- **Lihat Laporan:** Menampilkan seluruh data laporan yang tersimpan.
-- **Edit Laporan:** Mengubah informasi laporan yang sudah dibuat.
-- **Hapus Laporan:** Menghapus laporan yang tidak diperlukan.
-- **Status Kondisi:** Mengelompokkan kondisi lapangan menjadi:
-  - Aman
-  - Perlu Perbaikan
-  - Bahaya
-- **Penyimpanan Offline:** Data tersimpan secara lokal menggunakan SQLite sehingga tetap tersedia tanpa koneksi internet.
+- 📝 **Tambah Laporan** — Catat lokasi dan kondisi lapangan dengan mudah.
+- 📋 **Lihat Laporan** — Lihat semua laporan yang sudah tersimpan.
+- ✏️ **Edit Laporan** — Perbarui informasi jika ada perubahan kondisi.
+- 🗑️ **Hapus Laporan** — Hapus data yang sudah tidak diperlukan.
+- 🚦 **Status Kondisi** — Bedakan kondisi lapangan berdasarkan tiga status:
+  - 🟢 Aman
+  - 🟠 Perlu Perbaikan
+  - 🔴 Bahaya
+- 💾 **Penyimpanan Offline** — Data tetap tersimpan di perangkat meskipun aplikasi ditutup atau tidak terhubung ke internet.
 
-## 📁 Struktur Project
+## 🛠️ Teknologi yang Digunakan
+
+Project ini dibuat menggunakan beberapa teknologi berikut:
+
+| Teknologi | Kegunaan |
+|---|---|
+| React Native | Membangun aplikasi mobile |
+| Expo | Mempermudah pengembangan aplikasi |
+| TypeScript | Membantu penulisan kode lebih terstruktur |
+| SQLite | Menyimpan data laporan secara lokal |
+
+## 📂 Struktur Project
 
 ```text
 LaporanKondisiLapangan/
@@ -41,46 +49,60 @@ LaporanKondisiLapangan/
 └── README.md
 ```
 
-## ⚙️ Instalasi dan Menjalankan Aplikasi
+## 🚀 Cara Menjalankan Project
 
-1. Clone repository:
+Mau mencoba aplikasi ini di perangkat sendiri? Ikuti langkah berikut!
+
+**1. Clone repository**
 
 ```bash
 git clone https://github.com/melisanrhkm/LaporanKondisiLapangan.git
 ```
 
-2. Masuk ke folder project:
+**2. Masuk ke folder project**
 
 ```bash
 cd LaporanKondisiLapangan
 ```
 
-3. Install dependencies:
+**3. Install dependencies**
 
 ```bash
 npm install
 ```
 
-4. Install Expo SQLite:
+**4. Install SQLite**
 
 ```bash
 npx expo install expo-sqlite
 ```
 
-5. Jalankan aplikasi:
+**5. Jalankan aplikasi**
 
 ```bash
 npx expo start
 ```
 
-## 💾 Database
+Setelah itu, buka aplikasi menggunakan Expo Go atau emulator Android.
 
-Aplikasi menggunakan SQLite sebagai penyimpanan lokal dengan nama database `laporan_lapangan.db`.
+## 💾 Tentang Database
 
-Tabel `laporan` menyimpan informasi:
+Aplikasi ini menggunakan SQLite dengan nama database `laporan_lapangan.db`.
+
+Data laporan yang disimpan meliputi:
 
 - ID laporan
 - Lokasi
-- Kondisi
+- Kondisi lapangan
 - Deskripsi
 - Tanggal laporan
+
+Seluruh data disimpan secara lokal di perangkat sehingga aplikasi dapat digunakan tanpa koneksi internet.
+
+## 🎯 Tujuan Project
+
+Project ini dibuat sebagai sarana belajar sekaligus penerapan pengembangan aplikasi mobile, khususnya dalam penggunaan React Native, TypeScript, SQLite, dan konsep CRUD (Create, Read, Update, Delete).
+
+---
+
+⭐ Terima kasih sudah mengunjungi repository ini. Semoga project sederhana ini bisa bermanfaat!
