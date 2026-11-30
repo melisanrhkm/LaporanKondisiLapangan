@@ -84,9 +84,3 @@ Tabel `laporan` menyimpan informasi:
 - Kondisi
 - Deskripsi
 - Tanggal laporan
-
-## 👩‍💻 Pengembang
-
-**Melisa Nurhakim**
-
-Project Aplikasi Laporan Kondisi Lapangan.
